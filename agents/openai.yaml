@@ -1,0 +1,4 @@
+interface:
+  display_name: "WHFocus EDA"
+  short_description: "TI参考规范+WHFocus走线美学：Draw.io导图+嘉立创EDA原理图/CONFIGURE+高审美PCB布局布线+双重0DRC近景验收"
+  default_prompt: "使用 $whfocus-eda（WHFocus EDA），按从方案选型审计、Draw.io 电源树导图、嘉立创 EDA 分模块原理图与 CONFIGURE 页，到参考 TI 设计报告与 WHFocus 平行 45° 总线/Direct Connect 铺铜/底层电源分流规范的 PCB 布局布线，最后完成原理图+PCB 双重 0 DRC、全网表与近景视觉验收闭环。"
