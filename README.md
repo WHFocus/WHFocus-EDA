@@ -5,7 +5,7 @@
 <h1 align="center">WHFocus EDA (<code>whfocus-eda</code>)</h1>
 
 <p align="center">
-  <strong>嘉立创 EDA 专业版全流程硬件开发辅助技能（原“比内裤还体贴的 EDA”升级版）</strong><br/>
+  <strong>嘉立创 EDA 专业版全流程硬件开发辅助技能</strong><br/>
   把方案沟通、画框图、画原理图、生成引脚总表和自动查错串成一套清晰流程，减少低级失误和返工。
 </p>
 

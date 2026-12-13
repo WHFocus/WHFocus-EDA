@@ -1,12 +1,12 @@
 ---
 name: whfocus-eda
 description: >-
-  WHFocus EDA（原“比内裤还体贴的EDA”全面升级版）：融合德州仪器（TI）参考设计布局标准与 WHFocus 高审美工程美学，提供嘉立创 EDA 专业版全流程硬件开发、Draw.io 系统架构/电源树导图、分模块原理图规范绘制、CONFIGURE 引脚分配页、TI + WHFocus 级 PCB 布局布线，以及原理图+PCB 双重零容忍验收（DRC/网表/几何间距/全板与近景视觉巡检）的端到端硬件协作技能。
+  WHFocus EDA：融合德州仪器（TI）参考设计布局标准与 WHFocus 工程实践规范，提供嘉立创 EDA 专业版全流程硬件开发、Draw.io 系统架构/电源树导图、分模块原理图规范绘制、CONFIGURE 引脚分配页、TI + WHFocus 级 PCB 布局布线，以及原理图+PCB 双重 DRC/网表/几何间距/近景视觉验收的端到端硬件协作技能。
 ---
 
 # WHFocus EDA — 高审美、全闭环嘉立创 EDA 工程开发技能
 
-由维核科技工作室（WHFOCUS Studio）在原 `tiexin-eda`（比内裤还体贴的 EDA）基础上实战演进升级：把**方案与功耗审计、大厂级 Draw.io 导图、原理图美学、TI 参考规范 + WHFocus PCB 极简整齐走线美学、全自动化零容忍验收**融为一体的端到端硬件开发工作流。
+由维核科技工作室（WHFOCUS Studio）打造：把**方案与功耗审计、大厂级 Draw.io 导图、原理图规范、TI 参考布局与 WHFocus 规整布线规范、全自动化验收**融为一体的端到端硬件开发工作流。
 
 > **核心铁律**：
 > 1. 方案与引脚边界未对齐前绝不盲目画图；
